@@ -1,0 +1,6 @@
+export default {
+  singleQuote: true,
+  printWidth: 100,
+  plugins: ['prettier-plugin-tailwindcss'],
+  tailwindStylesheet: './src/app/styles.css',
+};
